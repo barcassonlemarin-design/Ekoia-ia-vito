@@ -1,2 +1,2 @@
 # Ekoia-ia-vito
-L'intelligence écoresponsable par excellence
+L'intelligence par excellence
